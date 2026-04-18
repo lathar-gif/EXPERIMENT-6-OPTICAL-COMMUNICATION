@@ -69,23 +69,17 @@ The system includes:
 ## Tabulation
 
 **Transmission Analysis Across Fiber Lengths**
-
-| S.No | Fiber Length (km) | Optical Power (Watts) | Optical Power (dBm) | Max Q Factor | Min BER | Eye Height | Decision Instant (Max Q / Min BER) |
-|------|-------------------|------------------------|----------------------|--------------|---------|-------------|-------------------------------------|
-|      |                   |                        |                      |              |         |             |                                     |
-|      |                   |                        |                      |              |         |             |                                     |
-|      |                   |                        |                      |              |         |             |                                     |
-|      |                   |                        |                      |              |         |             |                                     |
-|      |                   |                        |                      |              |         |             |                                     |
+<img width="1280" height="718" alt="WhatsApp Image 2026-04-18 at 11 13 26 AM" src="https://github.com/user-attachments/assets/54decf1e-6a7c-4bda-8eea-33edaa285503" />
 
 ---
 
 ## Graphs
 
-*(Insert plots of Optical Power, Q Factor, and BER vs. Fiber Length here)*
+<img width="1920" height="1080" alt="Screenshot 2026-04-18 141620" src="https://github.com/user-attachments/assets/ec7e718b-b201-4350-9389-d64086ec0c0a" />
+<img width="1920" height="1080" alt="Screenshot 2026-04-18 141512" src="https://github.com/user-attachments/assets/18395000-a5fc-4615-9893-938502d0559e" />
 
 ---
 
 ## RESULT
 
-*(Summarize key findings from simulation and analysis)*
+The OptiPerformer simulation of the optical communication system was successfully executed, and system performance was analyzed for different fiber lengths. It was observed that as fiber length increased, the received power decreased and BER increased, degrading the overall signal quality.
